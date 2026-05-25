@@ -7,3 +7,5 @@ Controls:
 - Space to restart the game
 
 Additional feature: The falling objects have different falling speeds, so the player must dodge them and be careful to not get trapped under slower moving ones.
+
+If nothing appears in the editor when the project is opened, go to the Project panel at the bottom of the screen, click on Scenes > SampleScene
